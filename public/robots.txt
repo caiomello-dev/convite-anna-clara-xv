@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin
 
-Sitemap: https://annaclaraxv.vercel.app/sitemap.xml
+Sitemap: https://convite-anna-clara-xv.vercel.app/sitemap.xml

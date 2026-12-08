@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#160307" />
+    <title>Anna Clara Hubner • XV Anos</title>
+    <meta
+      name="description"
+      content="Você está convidado para os 15 anos de Anna Clara Hubner — 26 de dezembro às 13:30h no Espaço RN, Rio Branco - AC. Toque para abrir o convite e confirmar presença."
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+
+    <!-- Open Graph / WhatsApp / Instagram Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Anna Clara Hubner • XV Anos" />
+    <meta property="og:title" content="Anna Clara Hubner • XV Anos" />
+    <meta
+      property="og:description"
+      content="Você está convidado para os 15 anos de Anna Clara Hubner — 26 de dezembro às 13:30h. Toque para abrir o convite e confirmar presença."
+    />
+    <meta property="og:url" content="https://annaclaraxv.vercel.app/" />
+    <meta property="og:image" content="https://annaclaraxv.vercel.app/images/og-convite.jpg" />
+    <meta property="og:image:secure_url" content="https://annaclaraxv.vercel.app/images/og-convite.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Convite de 15 Anos de Anna Clara Hubner — 26 de dezembro de 2026" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Anna Clara Hubner • XV Anos" />
+    <meta
+      name="twitter:description"
+      content="Você está convidado para os 15 anos de Anna Clara Hubner — 26 de dezembro às 13:30h. Toque para abrir o convite e confirmar presença."
+    />
+    <meta name="twitter:image" content="https://annaclaraxv.vercel.app/images/og-convite.jpg" />
+
+    <!-- Preconnect & Google Fonts (Cormorant Garamond + Plus Jakarta Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Preload das imagens críticas acima da dobra -->
+    <link rel="preload" as="image" href="/images/Referencia-nome-anna.png" fetchpriority="high" />
+    <link rel="preload" as="image" href="/images/Referencia-fundo-anna.jpeg" fetchpriority="high" />
+    <link rel="preload" as="image" href="/images/foto-provisoria-1.jpeg" fetchpriority="high" />
+
+    <!-- Dados Estruturados JSON-LD (Event) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "XV Anos de Anna Clara Hubner",
+        "startDate": "2026-12-26T13:30:00-05:00",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "@type": "Place",
+          "name": "Espaço RN",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Rua Edmundo Pinto, 58, Conjunto Parque dos Sabiás, Xavier Maia",
+            "addressLocality": "Rio Branco",
+            "addressRegion": "AC",
+            "addressCountry": "BR"
+          }
+        },
+        "image": ["https://annaclaraxv.vercel.app/images/og-convite.jpg"],
+        "description": "Celebração dos 15 anos de Anna Clara Hubner — Sábado, 26 de Dezembro de 2026 às 13:30h no Espaço RN, Rio Branco - AC."
+      }
+    </script>
+  </head>
+  <body class="bg-[#160307] text-[#F1F5F9] antialiased selection:bg-[#9E0E26]/60 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
